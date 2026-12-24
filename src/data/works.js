@@ -969,6 +969,56 @@ export const works = [
     ],
   }),
   createWork({
+    id: 'illust-2026-11-summary',
+    title: '11月イラストまとめ',
+    subtitle: '2026年の11月のイラスト集',
+    description: '2026年の11月のイラスト集',
+    tags: [workTags[1]],
+    publishedAt: '2026-11-30',
+    dateLabel: '2026/11/30',
+    sortDate: '2026-11-30',
+    recommendedRank: 204,
+    coverImagePosition: 'center 20%',
+    media: {
+      images: [
+        asset('ILLUST/ILLUST_2026_11/0.webp'),
+        asset('ILLUST/ILLUST_2026_11/1.webp'),
+        asset('ILLUST/ILLUST_2026_11/2.webp'),
+        asset('ILLUST/ILLUST_2026_11/3.webp'),
+      ],
+    },
+    sections: [
+      {
+        heading: 'メモ',
+        body: 'ナツたくさん描けた！！！',
+      },
+    ],
+  }),
+  createWork({
+    id: 'illust-2026-12-summary',
+    title: '12月イラストまとめ',
+    subtitle: '2026年の12月のイラスト集',
+    description: '2026年の12月のイラスト集',
+    tags: [workTags[1]],
+    publishedAt: '2026-12-31',
+    dateLabel: '2026/12/31',
+    sortDate: '2026-12-31',
+    recommendedRank: 204,
+    coverImagePosition: 'center 20%',
+    media: {
+      images: [
+        asset('ILLUST/ILLUST_2026_12/1.webp'),
+        asset('ILLUST/ILLUST_2026_12/2.webp'),
+      ],
+    },
+    sections: [
+      {
+        heading: 'メモ',
+        body: '来年も頑張る！！！',
+      },
+    ],
+  }),
+  createWork({
     id: 'illust-2026-09-summary',
     title: '9月イラストまとめ',
     subtitle: '2026年の9月のイラスト集',
