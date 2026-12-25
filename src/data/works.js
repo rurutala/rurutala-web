@@ -1009,6 +1009,7 @@ export const works = [
       images: [
         asset('ILLUST/ILLUST_2026_12/1.webp'),
         asset('ILLUST/ILLUST_2026_12/2.webp'),
+        asset('ILLUST/ILLUST_2026_12/3.webp'),
       ],
     },
     sections: [
